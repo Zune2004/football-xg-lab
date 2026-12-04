@@ -646,6 +646,7 @@ match_id,league,round,date,home,away,home_goals,away_goals,home_xg,home_xa,home_
 1325427327,Premier League,Regular Season - 13,2026-12-02,Liverpool,Sunderland,2,1,2.79,1.49,5,7,11,9,0.69,10,125,39,,,0.76,0.76,1,2,5,3,0.31,2,79,12,,
 1325426476,Premier League,Regular Season - 13,2026-12-02,Hull City,Nottingham Forest,1,1,1.99,0.51,3,6,7,4,0.37,8,51,23,,,0.81,0.4,1,4,7,1,0.63,2,67,16,,
 1325424774,Premier League,Regular Season - 13,2026-12-02,Chelsea,Crystal Palace,2,1,1.76,1.69,4,10,7,7,0.73,12,114,37,,,1.27,0.37,2,2,4,3,0.27,1,50,8,,
+1325429880,Premier League,Regular Season - 13,2026-12-03,Tottenham,Fulham,1,1,0.49,0.37,0,1,3,8,0.57,5,94,17,,,0.85,0.53,3,4,5,0,0.43,1,64,11,,
 1319129927,Serie A,Regular Season - 1,2026-08-22,Parma,Cagliari,0,1,0.75,0.71,2,2,10,1,0.47,3,,16,,,0.94,0.75,2,5,6,3,0.53,2,,16,,
 1319128225,Serie A,Regular Season - 1,2026-08-22,Genoa,Napoli,0,2,0.67,0.35,0,2,4,5,0.46,5,,18,,,0.77,1.33,3,4,4,5,0.54,5,,23,,
 1319131629,Serie A,Regular Season - 1,2026-08-22,Udinese,Como,1,1,2.14,1.14,4,3,12,2,0.41,1,,12,,,1.5,0.81,4,6,7,7,0.59,10,,18,,
