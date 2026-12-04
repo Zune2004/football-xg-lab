@@ -474,6 +474,7 @@ event_id,league,round,date,home,away,home_goals,away_goals,home_in,home_out,away
 2494126,Premier League,13,2026-12-02,Brentford,Arsenal,1,1,10,3,13,4,1.5,1.96,1
 2494127,Premier League,13,2026-12-02,Hull City,Nottingham Forest,1,1,11,6,5,7,1.74,0.94,1
 2494128,Premier League,13,2026-12-02,Aston Villa,Everton,2,1,10,4,11,3,1.54,1.64,1
+2494123,Premier League,13,2026-12-03,Tottenham Hotspur,Fulham,1,1,7,5,6,3,1.15,0.94,1
 2482138,Serie A,1,2026-08-22,Udinese,Como,1,1,10,6,13,7,1.6,2.06,1
 2482139,Serie A,1,2026-08-22,Genoa,Napoli,0,2,6,3,0,5,0.94,0.17,1
 2482144,Serie A,1,2026-08-22,Inter Milan,Monza,4,1,10,3,6,1,1.5,0.87,1
