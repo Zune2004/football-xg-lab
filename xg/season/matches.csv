@@ -99,6 +99,14 @@ event_id,league,round,date,home,away,home_goals,away_goals,home_in,home_out,away
 2508821,Bundesliga,11,2026-11-29,Freiburg,RB Leipzig,2,2,11,2,13,3,1.61,1.92,1
 2508824,Bundesliga,11,2026-11-29,Hoffenheim,Augsburg,0,4,10,3,10,9,1.5,1.71,1
 2508828,Bundesliga,12,2026-12-04,Bayern Munich,Paderborn,1,0,7,3,6,2,1.08,0.91,1
+2508829,Bundesliga,12,2026-12-05,Freiburg,Hoffenheim,1,1,7,,6,,,,0
+2508830,Bundesliga,12,2026-12-05,Bayer Leverkusen,Borussia Mönchengladbach,3,1,6,5,6,1,1.01,0.87,1
+2508831,Bundesliga,12,2026-12-05,Eintracht Frankfurt,Werder Bremen,2,1,8,5,3,3,1.29,0.52,1
+2508832,Bundesliga,12,2026-12-05,Augsburg,Köln,2,0,6,2,6,0,0.91,0.84,1
+2508833,Bundesliga,12,2026-12-05,RB Leipzig,Mainz,1,3,,,,,,,0
+2508835,Bundesliga,12,2026-12-05,Union Berlin,Hamburg,1,2,7,2,5,1,1.05,0.73,1
+2508834,Bundesliga,12,2026-12-06,Schalke 04,Borussia Dortmund,0,1,1,1,6,6,0.17,1.04,1
+2508836,Bundesliga,12,2026-12-06,Elversberg,Stuttgart,5,2,8,2,10,2,1.19,1.47,1
 2506172,La Liga,1,2026-08-15,Sevilla,Rayo Vallecano,2,1,9,4,5,1,1.4,0.73,1
 2506176,La Liga,1,2026-08-15,Deportivo Alavés,Getafe,3,0,11,7,3,3,1.78,0.52,1
 2506174,La Liga,1,2026-08-16,Espanyol,Levante,3,0,9,7,2,2,1.5,0.35,1
@@ -240,6 +248,13 @@ event_id,league,round,date,home,away,home_goals,away_goals,home_in,home_out,away
 2506303,La Liga,14,2026-11-30,Espanyol,Getafe,0,0,10,2,5,6,1.47,0.9,1
 2506314,La Liga,15,2026-12-04,Deportivo Alavés,Espanyol,2,2,4,2,5,2,0.63,0.77,1
 2506318,La Liga,15,2026-12-05,Racing de Santander,Deportivo de A Coruña,1,2,,,,,,,0
+2506309,La Liga,15,2026-12-05,Barcelona,Celta Vigo,4,1,6,5,2,1,1.01,0.31,1
+2506312,La Liga,15,2026-12-05,Villarreal,Real Sociedad,3,1,9,9,4,5,1.57,0.73,1
+2506317,La Liga,15,2026-12-05,Rayo Vallecano,Levante,2,1,3,6,2,5,0.62,0.45,1
+2506310,La Liga,15,2026-12-06,Atlético Madrid,Real Betis,5,6,3,2,3,4,0.49,0.56,1
+2506311,La Liga,15,2026-12-06,Athletic Bilbao,Real Madrid,1,1,13,5,6,3,1.99,0.94,1
+2506315,La Liga,15,2026-12-06,Getafe,Valencia,0,3,6,6,0,1,1.04,0.03,1
+2506316,La Liga,15,2026-12-06,Osasuna,Elche,2,0,4,1,3,2,0.59,0.49,1
 2489463,Ligue 1,1,2026-08-21,Marseille,Strasbourg,4,0,9,5,3,2,1.43,0.49,1
 2489464,Ligue 1,1,2026-08-22,Nice,Lorient,0,0,6,1,2,1,0.87,0.31,1
 2489466,Ligue 1,1,2026-08-22,Toulouse,Lyon,0,2,7,2,1,1,1.05,0.17,1
@@ -349,6 +364,14 @@ event_id,league,round,date,home,away,home_goals,away_goals,home_in,home_out,away
 2489562,Ligue 1,12,2026-11-29,Lyon,Monaco,1,3,10,3,11,4,1.5,1.68,1
 2489565,Ligue 1,12,2026-11-29,Toulouse,Rennes,3,2,9,,10,,,,0
 2489575,Ligue 1,13,2026-12-04,Toulouse,Paris Saint-Germain,0,2,1,1,7,4,0.17,1.12,1
+2489570,Ligue 1,13,2026-12-05,Lille,Auxerre,1,1,8,2,2,1,1.19,0.31,1
+2489572,Ligue 1,13,2026-12-05,Monaco,Angers,2,1,,,,,,,0
+2489574,Ligue 1,13,2026-12-05,Strasbourg,Lorient,0,2,4,3,5,0,0.66,0.7,1
+2489577,Ligue 1,13,2026-12-05,Paris FC,Le Mans,0,0,,,,,,,0
+2489578,Ligue 1,13,2026-12-05,Lens,Le Havre,0,1,5,3,6,1,0.8,0.87,1
+2489571,Ligue 1,13,2026-12-06,Marseille,Nice,1,0,4,2,1,4,0.63,0.28,1
+2489573,Ligue 1,13,2026-12-06,Rennes,Brest,4,3,8,2,0,3,1.19,0.1,1
+2489576,Ligue 1,13,2026-12-06,Troyes,Lyon,1,2,,,,,,,0
 2494000,Premier League,1,2026-08-21,Arsenal,Coventry City,3,0,10,10,1,3,1.74,0.24,1
 2494001,Premier League,1,2026-08-22,Hull City,Manchester United,2,0,5,3,15,6,0.8,2.3,1
 2494002,Premier League,1,2026-08-22,Everton,Crystal Palace,2,0,11,5,8,3,1.71,1.22,1
@@ -480,6 +503,15 @@ event_id,league,round,date,home,away,home_goals,away_goals,home_in,home_out,away
 2494128,Premier League,13,2026-12-02,Aston Villa,Everton,2,1,10,4,11,3,1.54,1.64,1
 2494123,Premier League,13,2026-12-03,Tottenham Hotspur,Fulham,1,1,7,5,6,3,1.15,0.94,1
 2494135,Premier League,14,2026-12-05,Chelsea,Liverpool,3,0,17,6,5,4,2.58,0.84,1
+2494130,Premier League,14,2026-12-05,Manchester United,Coventry City,3,1,15,9,4,6,2.41,0.76,1
+2494132,Premier League,14,2026-12-05,Bournemouth,Hull City,0,2,15,9,4,2,2.41,0.63,1
+2494136,Premier League,14,2026-12-05,Brentford,Manchester City,1,1,13,1,13,4,1.85,1.96,1
+2494137,Premier League,14,2026-12-05,Leeds United,Ipswich Town,2,1,7,3,6,0,1.08,0.84,1
+2494138,Premier League,14,2026-12-05,Nottingham Forest,Brighton and Hove Albion,0,0,8,3,11,4,1.22,1.68,1
+2494139,Premier League,14,2026-12-05,Aston Villa,Crystal Palace,3,3,15,7,4,1,2.34,0.59,1
+2494131,Premier League,14,2026-12-06,Newcastle United,Sunderland,0,1,6,2,1,0,0.91,0.14,1
+2494133,Premier League,14,2026-12-06,Everton,Fulham,2,2,6,3,2,3,0.94,0.38,1
+2494134,Premier League,14,2026-12-06,Tottenham Hotspur,Arsenal,1,1,3,1,2,2,0.45,0.35,1
 2482138,Serie A,1,2026-08-22,Udinese,Como,1,1,10,6,13,7,1.6,2.06,1
 2482139,Serie A,1,2026-08-22,Genoa,Napoli,0,2,6,3,0,5,0.94,0.17,1
 2482144,Serie A,1,2026-08-22,Inter Milan,Monza,4,1,10,3,6,1,1.5,0.87,1
@@ -612,3 +644,10 @@ event_id,league,round,date,home,away,home_goals,away_goals,home_in,home_out,away
 2482259,Serie A,13,2026-11-30,Cagliari,AC Milan,0,1,8,5,8,6,1.29,1.32,1
 2482273,Serie A,14,2026-12-04,Bologna,Roma,1,0,9,4,16,5,1.4,2.41,1
 2482277,Serie A,14,2026-12-05,Monza,Como,2,0,6,1,0,1,0.87,0.03,1
+2482270,Serie A,14,2026-12-05,Napoli,Lecce,0,1,,,,,,,0
+2482275,Serie A,14,2026-12-05,Frosinone,Inter Milan,4,4,,,,,,,0
+2482268,Serie A,14,2026-12-06,Lazio,Atalanta,2,2,6,4,4,5,0.98,0.73,1
+2482269,Serie A,14,2026-12-06,AC Milan,Parma,1,0,4,2,1,1,0.63,0.17,1
+2482271,Serie A,14,2026-12-06,Genoa,Torino,2,2,3,2,7,0,0.49,0.98,1
+2482272,Serie A,14,2026-12-06,Juventus,Udinese,4,0,3,5,0,2,0.59,0.07,1
+2482276,Serie A,14,2026-12-07,Venezia,Sassuolo,2,1,10,3,2,2,1.5,0.35,1
