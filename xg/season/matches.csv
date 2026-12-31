@@ -594,6 +594,13 @@ event_id,league,round,date,home,away,home_goals,away_goals,home_in,home_out,away
 2494173,Premier League,18,2026-12-29,Everton,Manchester City,0,0,7,4,5,4,1.12,0.84,1
 2494174,Premier League,18,2026-12-29,Tottenham Hotspur,Brighton and Hove Albion,1,1,8,3,8,7,1.22,1.36,1
 2494177,Premier League,18,2026-12-29,Hull City,Leeds United,0,5,2,,11,,,,0
+2494170,Premier League,18,2026-12-30,Manchester United,Sunderland,2,0,7,2,4,2,1.05,0.63,1
+2494171,Premier League,18,2026-12-30,Newcastle United,Nottingham Forest,2,2,8,4,18,4,1.26,2.66,1
+2494172,Premier League,18,2026-12-30,Fulham,Arsenal,1,2,5,3,12,3,0.8,1.78,1
+2494175,Premier League,18,2026-12-30,Crystal Palace,Bournemouth,0,2,5,3,12,8,0.8,1.95,1
+2494176,Premier League,18,2026-12-30,Ipswich Town,Chelsea,0,4,1,3,14,8,0.24,2.23,1
+2494178,Premier League,18,2026-12-30,Aston Villa,Liverpool,2,5,13,5,15,7,1.99,2.34,1
+2494179,Premier League,18,2026-12-30,Coventry City,Brentford,1,3,8,6,14,3,1.32,2.06,1
 2482138,Serie A,1,2026-08-22,Udinese,Como,1,1,10,6,13,7,1.6,2.06,1
 2482139,Serie A,1,2026-08-22,Genoa,Napoli,0,2,6,3,0,5,0.94,0.17,1
 2482144,Serie A,1,2026-08-22,Inter Milan,Monza,4,1,10,3,6,1,1.5,0.87,1
